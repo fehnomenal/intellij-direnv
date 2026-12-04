@@ -23,7 +23,9 @@ repositories {
 
 // Dependencies are managed with Gradle version catalog - read more: https://docs.gradle.org/current/userguide/platforms.html#sub:version-catalog
 dependencies {
-//    implementation(libs.exampleLibrary)
+    // IntelliJ 2026.3 (build 263) no longer exposes Jackson to third-party plugins,
+    // so bundle jackson-core with the plugin (it lands in the plugin's lib/ folder).
+    implementation(libs.jacksonCore)
 }
 
 // Set the JVM language level used to build the project.

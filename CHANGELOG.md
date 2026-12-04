@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [0.2.11] - 2026-12-04
+
+- Bundle `jackson-core`: IntelliJ Platform 2026.3 (build 263) no longer provides Jackson to plugins, which made every run configuration fail with `NoClassDefFoundError: com/fasterxml/jackson/core/JsonFactory`
+
 ## [0.2.10] - 2024-07-27
 
 - Remove upper version bound
