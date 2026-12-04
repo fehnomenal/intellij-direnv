@@ -1,6 +1,7 @@
 [versions]
 # libraries
 exampleLibrary = "24.1.0"
+jackson = "2.18.2"
 
 # plugins
 kotlin = "1.9.24"
@@ -10,6 +11,7 @@ qodana = "2024.1.5"
 kover = "0.8.1"
 
 [libraries]
+jacksonCore = { group = "com.fasterxml.jackson.core", name = "jackson-core", version.ref = "jackson" }
 exampleLibrary = { group = "com.example", name = "exampleLibrary", version.ref = "exampleLibrary" }
 
 [plugins]
